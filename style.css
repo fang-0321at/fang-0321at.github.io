@@ -1,64 +1,64 @@
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-}
-nav{
-    background_color:#333;
-    text-align:center;
-    padding:14px;
-}
-nav a{
-    color:#fff;
-    text-decoration:none;
-    margin:0 12px;
-    transition:0.3s;
-}
-nav a:hover{
-    color:#87cefa;
-}
-body{
-    padding:20px;
-    background:#f4f6f8;
-}
-h1{
-    margin:15px 0;
-}
-h2{
-    margin:10px 0;
-}
-img{
-    width:100%;
-    margin:15px 0;
-    border-radius:8px;
-}
-ul{
-    margin-left:24px;
-    margin-bottom:16px;
-}
-table{
-    width:100%;
-    border-collapse:collapse;
-    margin-bottom: 16px;
-}
-th,td{
-    border：1px solid #999;
-    padding: 10px;
-}
-button{
-    padding: 8px20px;
-    boeder:none;
-    border-radius:6px;
-    background:#4298f5;
-    color:#fff;
-    cursor:pointer;
-    transition:0.3s;
-}
-button:hover{
-    background:#2677dd;
-}
-media(max-width:700px){
-    body{
-        padding:10px;
-    }
-}
+*{ /* Applies the global reset selector. */
+    margin:0; /* Removes default outer spacing. */
+    padding:0; /* Removes default inner spacing. */
+    box-sizing:border-box; /* Includes borders and padding in element dimensions. */
+} /* Closes the global reset rule. */
+nav{ /* Styles the navigation container. */
+    background_color:#333; /* Sets the navigation background color. */
+    text-align:center; /* Centers navigation content horizontally. */
+    padding:14px; /* Adds vertical and horizontal navigation padding. */
+} /* Closes the navigation container rule. */
+nav a{ /* Styles navigation links. */
+    color:#fff; /* Sets navigation link text to white. */
+    text-decoration:none; /* Removes underlines from navigation links. */
+    margin:0 12px; /* Adds horizontal spacing between navigation links. */
+    transition:0.3s; /* Adds a smooth 0.3-second style transition. */
+} /* Closes the navigation link rule. */
+nav a:hover{ /* Styles navigation links while hovered. */
+    color:#87cefa; /* Changes the hovered link color. */
+} /* Closes the navigation hover rule. */
+body{ /* Styles the page body. */
+    padding:20px; /* Adds space around the page content. */
+    background:#f4f6f8; /* Sets the page background color. */
+} /* Closes the body rule. */
+h1{ /* Styles level-one headings. */
+    margin:15px 0; /* Adds vertical spacing around level-one headings. */
+} /* Closes the level-one heading rule. */
+h2{ /* Styles level-two headings. */
+    margin:10px 0; /* Adds vertical spacing around level-two headings. */
+} /* Closes the level-two heading rule. */
+img{ /* Styles images. */
+    width:100%; /* Makes images fill their available width. */
+    margin:15px 0; /* Adds vertical spacing around images. */
+    border-radius:8px; /* Rounds the image corners. */
+} /* Closes the image rule. */
+ul{ /* Styles unordered lists. */
+    margin-left:24px; /* Indents the unordered list. */
+    margin-bottom:16px; /* Adds space below the unordered list. */
+} /* Closes the unordered list rule. */
+table{ /* Styles tables. */
+    width:100%; /* Makes the table fill the available width. */
+    border-collapse:collapse; /* Combines adjacent table borders. */
+    margin-bottom: 16px; /* Adds space below the table. */
+} /* Closes the table rule. */
+th,td{ /* Styles table headers and cells. */
+    border：1px solid #999; /* Sets table header and cell borders. */
+    padding: 10px; /* Adds space inside table headers and cells. */
+} /* Closes the table header and cell rule. */
+button{ /* Styles buttons. */
+    padding: 8px20px; /* Sets button padding. */
+    boeder:none; /* Removes the button border. */
+    border-radius:6px; /* Rounds the button corners. */
+    background:#4298f5; /* Sets the button background color. */
+    color:#fff; /* Sets the button text color. */
+    cursor:pointer; /* Shows a pointer cursor over the button. */
+    transition:0.3s; /* Adds a smooth 0.3-second style transition. */
+} /* Closes the button rule. */
+button:hover{ /* Styles buttons while hovered. */
+    background:#2677dd; /* Changes the hovered button background color. */
+} /* Closes the button hover rule. */
+media(max-width:700px){ /* Starts styles for screens up to 700 pixels wide. */
+    body{ /* Styles the body inside the responsive rule. */
+        padding:10px; /* Reduces body padding on smaller screens. */
+    } /* Closes the responsive body rule. */
+} /* Closes the responsive media rule. */
