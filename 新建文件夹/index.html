@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal homepage">
+    <title>Home | My Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: linear-gradient(135deg, #f0f4f8, #dce8f5);
+            color: #2d3748;
+            line-height: 1.7;
+        }
+
+        header {
+            background-color: #2b3a55;
+            padding: 18px 32px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            color: #fff;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: #e2e8f0;
+            text-decoration: none;
+            margin-left: 22px;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #63b3ed;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .card {
+            background: #fff;
+            padding: 32px;
+            border-radius: 14px;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+            margin-bottom: 28px;
+        }
+
+        h1 {
+            color: #2b3a55;
+            margin-bottom: 14px;
+        }
+
+        h2 {
+            color: #334155;
+            margin: 22px 0 10px;
+            font-size: 20px;
+        }
+
+        .home-img {
+            width: 220px;
+            border-radius: 14px;
+            margin: 18px 0;
+            display: block;
+        }
+
+        ul {
+            margin: 12px 0 12px 24px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        button {
+            background-color: #3b82f6;
+            color: white;
+            border: none;
+            padding: 10px 22px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 15px;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background-color: #2563eb;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 14px;
+        }
+
+        .tag {
+            background: #e6f0ff;
+            color: #2563eb;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+
+        .btn-link {
+            display: inline-block;
+            margin-top: 16px;
+            color: #2563eb;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn-link:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            padding: 26px;
+            background-color: #2b3a55;
+            color: #cbd5e1;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0 10px;
+            }
+
+            .home-img {
+                width: 100%;
+                max-width: 280px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">My Profile</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about me.html">About Me</a>
+            <a href="#welcome">Welcome</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <section class="card" id="welcome">
+            <h1>Welcome to My Homepage</h1>
+            <p>
+                Hi, I am an undergraduate student majoring in Data Science and Big Data Technology.
+                This is my personal website, where I share my study, projects and interests.
+            </p>
+
+            <img class="home-img" src="https://aka.doubaocdn.com/s/lFozgEh19T" alt="Profile photo">
+
+            <button onclick="sayHello()">Click Me</button>
+            <br>
+            <a class="btn-link" href="about me.html">Learn more about me →</a>
+        </section>
+
+        <section class="card">
+            <h2>What I Am Learning</h2>
+            <ul>
+                <li>C programming</li>
+                <li>Web development with HTML and CSS</li>
+                <li>Data science and big data knowledge</li>
+                <li>English study</li>
+            </ul>
+
+            <div class="tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">C Language</span>
+                <span class="tag">Data Science</span>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>My Interests</h2>
+            <p>
+                I enjoy music, photography and exploring new technology.
+                I also like working on small web projects in my free time.
+            </p>
+        </section>
+    </div>
+
+    <footer>
+        <p>Created by myself with AI-assisted code.</p>
+    </footer>
+
+    <script>
+        function sayHello() {
+            alert("Welcome! Thanks for visiting my homepage.");
+        }
+    </script>
+
+</body>
+</html>
+<footer>
+    <p>Created by myself with AI-assisted HTML and CSS code.</p>
+</footer>

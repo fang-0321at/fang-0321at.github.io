@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal introduction page">
+    <title>About Me</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: linear-gradient(135deg, #f0f4f8, #dce8f5);
+            color: #2d3748;
+            line-height: 1.7;
+        }
+
+        header {
+            background-color: #2b3a55;
+            padding: 18px 32px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            color: #fff;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: #e2e8f0;
+            text-decoration: none;
+            margin-left: 22px;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #63b3ed;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .card {
+            background: #fff;
+            padding: 32px;
+            border-radius: 14px;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+            margin-bottom: 28px;
+        }
+
+        h1 {
+            color: #2b3a55;
+            margin-bottom: 14px;
+        }
+
+        h2 {
+            color: #334155;
+            margin: 22px 0 10px;
+            font-size: 20px;
+        }
+
+        .profile-img {
+            width: 220px;
+            border-radius: 14px;
+            margin: 18px 0;
+            display: block;
+        }
+
+        ul {
+            margin: 12px 0 12px 24px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        button {
+            background-color: #3b82f6;
+            color: white;
+            border: none;
+            padding: 10px 22px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 15px;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background-color: #2563eb;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 14px;
+        }
+
+        .tag {
+            background: #e6f0ff;
+            color: #2563eb;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+
+        .info-row {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-top: 10px;
+        }
+
+        .info-item {
+            background: #f8fafc;
+            padding: 8px 14px;
+            border-radius: 8px;
+            font-size: 15px;
+        }
+
+        .contact a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+
+        .contact a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            padding: 26px;
+            background-color: #2b3a55;
+            color: #cbd5e1;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0 10px;
+            }
+
+            .profile-img {
+                width: 100%;
+                max-width: 280px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">My Profile</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about me.html">About Me</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <section class="card">
+            <h1>Hello, I Am an Undergraduate Student</h1>
+            <p>
+                I am currently studying Data Science and Big Data Technology.
+                I enjoy learning programming, building web pages, and exploring
+                new technology. I keep improving myself through practice and
+                hope to meet more friends who share the same interests.
+            </p>
+
+            <img class="profile-img" src="https://aka.doubaocdn.com/s/lFozgEh19T" alt="Profile photo">
+
+            <div class="info-row">
+                <div class="info-item">Major: Data Science and Big Data Technology</div>
+                <div class="info-item">Status: Undergraduate Student</div>
+            </div>
+
+            <h2>My Goals</h2>
+            <ul>
+                <li>Keep learning C language and web development</li>
+                <li>Improve my English and prepare for exams</li>
+                <li>Finish more course projects and gain experience</li>
+                <li>Keep growing and become a better student</li>
+            </ul>
+
+            <button onclick="sayHello()">Say Hello</button>
+        </section>
+
+        <section class="card">
+            <h2>My Interests</h2>
+            <p>Besides study, I like music, photography and discovering new things.</p>
+
+            <div class="tags">
+                <span class="tag">Programming</span>
+                <span class="tag">Web Design</span>
+                <span class="tag">Data Science</span>
+                <span class="tag">Music</span>
+                <span class="tag">Photography</span>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>About My Personality</h2>
+            <ul>
+                <li>I am willing to try new things and search for answers by myself</li>
+                <li>I care about details and want my pages simple and clean</li>
+                <li>I am still learning and will keep improving</li>
+            </ul>
+        </section>
+
+        <section class="card contact" id="contact">
+            <h2>Contact Me</h2>
+            <p>If you want to talk about study or projects, feel free to email me.</p>
+            <p>Email: <a href="mailto:example@email.com">example@email.com</a></p>
+        </section>
+    </div>
+
+    <footer>
+        <p>This is my personal introduction page, created by myself.</p>
+    </footer>
+
+    <script>
+        function sayHello() {
+            alert("Hello! Nice to meet you.");
+        }
+    </script>
+
+</body>
+</html>
+<footer>
+    <p>Created by myself with AI-assisted HTML and CSS code.</p>
+</footer>
+

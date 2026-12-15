@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Notes</title>
+
+    <style>
+        /*
+          CSS 基础解释
+          1. CSS 用来设置网页的颜色、字体、间距和布局。
+          2. 基本格式：
+             选择器 {
+                 属性: 值;
+             }
+        */
+
+        /* 通配符选择器：选中页面中的所有元素 */
+        * {
+            margin: 0;          /* 清除浏览器默认的外边距 */
+            padding: 0;        /* 清除浏览器默认的内边距 */
+            box-sizing: border-box; /* 让宽度包含 padding 和 border */
+        }
+
+        /* 标签选择器：设置整个 body 的样式 */
+        body {
+            font-family: "Segoe UI", Arial, sans-serif; /* 设置字体 */
+            background: linear-gradient(135deg, #f0f4f8, #dce8f5); /* 渐变背景 */
+            color: #2d3748;    /* 文字颜色 */
+            line-height: 1.7;  /* 行高，让文字更容易阅读 */
+        }
+
+        /* 类选择器：HTML 中使用 class="header" */
+        .header {
+            background-color: #2b3a55; /* 背景颜色 */
+            padding: 18px 32px;        /* 上下、左右内边距 */
+            display: flex;             /* 使用弹性布局 */
+            justify-content: space-between; /* 两端对齐 */
+            align-items: center;       /* 垂直居中 */
+            flex-wrap: wrap;           /* 空间不足时自动换行 */
+        }
+
+        .logo {
+            color: #ffffff;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        /* 后代选择器：只选择 nav 里面的 a */
+        nav a {
+            color: #e2e8f0;
+            text-decoration: none; /* 去掉下划线 */
+            margin-left: 22px;
+            transition: color 0.3s; /* 颜色变化时产生过渡效果 */
+        }
+
+        /* 鼠标移动到链接上时的样式 */
+        nav a:hover {
+            color: #63b3ed;
+        }
+
+        .container {
+            max-width: 900px; /* 内容区域的最大宽度 */
+            margin: 40px auto; /* 上下留白，左右自动居中 */
+            padding: 0 20px;
+        }
+
+        .card {
+            background-color: #ffffff;
+            padding: 32px;
+            border-radius: 14px; /* 圆角 */
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08); /* 阴影 */
+            margin-bottom: 28px;
+        }
+
+        h1 {
+            color: #2b3a55;
+            margin-bottom: 14px;
+        }
+
+        .button {
+            background-color: #3b82f6;
+            color: #ffffff;
+            border: none;
+            padding: 10px 22px;
+            border-radius: 8px;
+            cursor: pointer; /* 鼠标移上去显示手形 */
+        }
+
+        .button:hover {
+            background-color: #2563eb;
+        }
+
+        /* 响应式设计：屏幕宽度小于 600px 时生效 */
+        @media (max-width: 600px) {
+            .header {
+                flex-direction: column; /* 改为纵向排列 */
+                gap: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">My Website</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Me</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h1>CSS Explanation</h1>
+            <p>
+                This page explains the basic CSS rules used in your website.
+            </p>
+            <button class="button">Example Button</button>
+        </section>
+    </main>
+</body>
+</html>
+<footer>
+    <p>Created by myself with AI-assisted HTML and CSS code.</p>
+</footer>
