@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About - My Work</title>
+  <title>Home - My Work</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -12,8 +12,8 @@
       <h1 class="logo">My Work Space</h1>
       <nav>
         <ul class="nav-list">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html" class="active">About</a></li>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
@@ -21,23 +21,30 @@
   </header>
 
   <main>
-    <section class="page-section">
+    <section class="hero">
       <div class="container">
-        <h2>About Me</h2>
-        <p>I am learning web development, practicing HTML, CSS and multi-page website structure.</p>
+        <h2>Welcome to My Work</h2>
+        <p>This is a basic project for practicing web structure and multi-page navigation.</p>
+        <a href="about.html" class="btn">Learn More</a>
+      </div>
+    </section>
 
-        <h3>Learning Goals</h3>
-        <ul class="check-list">
-          <li>Build clear page structure</li>
-          <li>Realize jump between different pages</li>
-          <li>Use unified style to beautify pages</li>
-          <li>Make pages display well on different devices</li>
-        </ul>
-
-        <div class="info-box">
-          <p><strong>Project Name:</strong> work</p>
-          <p><strong>Number of Pages:</strong> 3</p>
-          <p><strong>Main Technology:</strong> HTML + CSS</p>
+    <section class="cards">
+      <div class="container">
+        <h3>Pages Introduction</h3>
+        <div class="card-list">
+          <article class="card">
+            <h4>Home</h4>
+            <p>Show the entry of the project, navigation and simple introduction.</p>
+          </article>
+          <article class="card">
+            <h4>About</h4>
+            <p>Introduce personal information, learning content and practice goals.</p>
+          </article>
+          <article class="card">
+            <h4>Contact</h4>
+            <p>Provide contact information and message form.</p>
+          </article>
         </div>
       </div>
     </section>
@@ -46,13 +53,8 @@
   <footer class="site-footer">
     <div class="container">
       <p>© 2026 My Work Space</p>
+      <p class="ai-note">Website created with AI assistance</p>
     </div>
   </footer>
 </body>
 </html>
-<footer class="site-footer">
-    <div class="container">
-      <p>© 2026 My Work Space</p >
-      <p class="ai-note">Completed with AI assistance</p >
-    </div>
-  </footer>
